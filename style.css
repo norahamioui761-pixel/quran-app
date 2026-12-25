@@ -1,0 +1,181 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f1f5f2;
+  color: #1f2a24;
+}
+
+/* ---------- En-tête ---------- */
+header {
+  background: linear-gradient(135deg, #0b5d3b, #137a50);
+  color: #fff;
+  padding: 25px 20px;
+  text-align: center;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+header h1 {
+  width: 100%;
+  margin: 0 0 10px;
+  font-size: 32px;
+  color: #f5d77a;
+}
+
+header select,
+header input {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  min-width: 200px;
+}
+
+header input {
+  min-width: 240px;
+}
+
+header button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background: #f5d77a;
+  color: #3b2f00;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+
+header button:hover {
+  background: #ffe9a0;
+  transform: translateY(-2px);
+}
+
+/* ---------- Sourate aléatoire ---------- */
+#highlight:not(:empty) {
+  max-width: 600px;
+  margin: 20px auto 0;
+  padding: 15px 20px;
+  background: #fff8dc;
+  border: 2px solid #f5d77a;
+  border-radius: 12px;
+  text-align: center;
+}
+
+#highlight h2 {
+  margin: 0 0 5px;
+  color: #0b5d3b;
+}
+
+#highlight p {
+  margin: 0;
+}
+
+/* ---------- Messages ---------- */
+#statusMessage {
+  text-align: center;
+  font-weight: 600;
+  color: #b3261e;
+  min-height: 20px;
+  margin: 15px 0 0;
+}
+
+#trackCount {
+  text-align: center;
+  color: #5b6b62;
+  margin: 5px 0 15px;
+}
+
+/* ---------- Grille de cartes ---------- */
+#tracksContainer {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 18px;
+  padding: 0 20px 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.track-card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 18px;
+  text-align: center;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.track-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.14);
+}
+
+.track-card h3 {
+  margin: 0 0 6px;
+  color: #0b5d3b;
+  font-size: 18px;
+}
+
+.track-card p {
+  margin: 4px 0;
+  color: #5b6b62;
+}
+
+.track-card .arabic {
+  font-family: "Amiri", "Traditional Arabic", "Times New Roman", serif;
+  font-size: 28px;
+  color: #1f2a24;
+  margin: 8px 0;
+}
+
+/* ---------- Bouton Écouter et lecteur audio ---------- */
+.listen-btn {
+  margin-top: 10px;
+  padding: 8px 20px;
+  border: none;
+  border-radius: 20px;
+  background: #0b5d3b;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.listen-btn:hover {
+  background: #137a50;
+}
+
+.listen-btn:disabled {
+  background: #9bb5a8;
+  cursor: wait;
+}
+
+.audio-box {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #b3261e;
+}
+
+.audio-box audio {
+  width: 100%;
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 24px;
+  }
+
+  header select,
+  header input {
+    width: 100%;
+  }
+}
